@@ -16,7 +16,7 @@ async fn main() -> Result<()> {
     tracing::subscriber::set_global_default(subscriber)?;
 
     let s = stream::chat_stream(
-        constant::NVIDIA_NEMOTRON_3_MODEL,
+        constant::FREE_MODEL,
         Some("你是一个全能助手"),
         "道德经的第四章是啥",
     );

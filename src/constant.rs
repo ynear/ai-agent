@@ -1,1 +1,1 @@
-pub const NVIDIA_NEMOTRON_3_MODEL: &str = "baidu/ernie-5.5-flash-preview:free";
+pub const FREE_MODEL: &str = "nvidia/nemotron-3.5-super-vl:free";

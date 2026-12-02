@@ -15,7 +15,7 @@ async fn main() -> Result<()> {
     tracing::subscriber::set_global_default(subscriber)?;
 
     let content = structured::chat_complete_structured(
-        constant::NVIDIA_NEMOTRON_3_MODEL,
+        constant::FREE_MODEL,
         Some("你是一个全能助手"),
         "爱尔兰的首都是哪里",
     )

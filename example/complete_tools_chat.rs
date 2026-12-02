@@ -24,7 +24,7 @@ async fn main() -> anyhow::Result<()> {
 
     println!("=== 测试: 计算任务 ===");
     let result = complete_with_tools::chat_complete(
-        constant::NVIDIA_NEMOTRON_3_MODEL,
+        constant::FREE_MODEL,
         Some(system_prompt),
         "123456789 乘以 987654321 等于多少？",
         &toolbox,
